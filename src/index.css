@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3c5500;
+  --color-on-primary: #ffffff;
+  --color-bg-base: #FAF7EF;
+  --color-card-white: #ffffff;
+  --color-on-surface: #201b11;
+  --color-on-surface-variant: #444939;
+  --color-secondary: #536500;
+  --color-secondary-container: #d2ea7a;
+  --color-on-secondary-container: #576a00;
+  --color-tertiary: #5a4a43;
+  --color-tertiary-container: #73625a;
+  --color-primary-container: #4f6f00;
+  --color-on-primary-container: #c9f17c;
+  --color-outline: #747967;
+  --color-outline-variant: #c4c9b4;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --font-sans: 'GmarketSansMedium', 'Hanken Grotesk', 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-vietnam: 'Be Vietnam Pro', sans-serif;
+  --font-gmarket-bold: 'GmarketSansBold', sans-serif;
+
+  --shadow-custom-card: 0px 4px 20px rgba(79, 111, 0, 0.06);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-base);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Material symbols utility config */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar hide helper */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
